@@ -20,12 +20,12 @@
 <td align="center" valign="top" width="180">
   <a href="https://github.com/heojy"><img src="https://github.com/heojy.png?size=200" width="110" height="110" alt="허주영" /></a><br />
   <a href="https://github.com/heojy"><b>허주영</b></a><br />
-  <sub>System&nbsp;Architecture<br />Static&nbsp;Avoidance<br />Mission&nbsp;&amp;&nbsp;Integration</sub>
+  <sub>System&nbsp;Architecture<br />Static&nbsp;Avoidance<br />Fork&nbsp;Sign<br />Mission&nbsp;&amp;&nbsp;Integration</sub>
 </td>
 <td align="center" valign="top" width="180">
   <a href="https://github.com/namgyu021210"><img src="https://github.com/namgyu021210.png?size=200" width="110" height="110" alt="이남규" /></a><br />
   <a href="https://github.com/namgyu021210"><b>이남규</b></a><br />
-  <sub>Perception&nbsp;&amp;&nbsp;HSV<br />Cone&nbsp;&amp;&nbsp;Parking<br />Bag&nbsp;Viewer</sub>
+  <sub><ins><b>Team&nbsp;Lead</b></ins><br />Perception&nbsp;&amp;&nbsp;HSV<br />Cone&nbsp;&amp;&nbsp;Parking<br />Bag&nbsp;Viewer</sub>
 </td>
 <td align="center" valign="top" width="180">
   <a href="https://github.com/esem5377"><img src="https://github.com/esem5377.png?size=200" width="110" height="110" alt="김은수" /></a><br />
